@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ecua Motors</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #0b0f1a;
+            color: #ffffff;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px;
+            border-bottom: 4px solid #007BFF;
+            background: linear-gradient(90deg, #020024, #090979, #007BFF);
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 1.2em;
+        }
+
+        .contenedor {
+            padding: 30px;
+            border: 5px solid #007BFF;
+            margin: 20px;
+            border-radius: 15px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #00bfff;
+        }
+
+        .autos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .auto-card {
+            background-color: #11162a;
+            border: 3px solid #007BFF;
+            border-radius: 15px;
+            padding: 15px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .auto-card:hover {
+            transform: scale(1.05);
+        }
+
+        .auto-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .auto-card h3 {
+            margin: 10px 0;
+            color: #00bfff;
+        }
+
+        .video-section {
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        iframe, video {
+            width: 100%;
+            max-width: 700px;
+            height: 400px;
+            border: 4px solid #007BFF;
+            border-radius: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            border-top: 4px solid #007BFF;
+            margin-top: 40px;
+            background-color: #050814;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🚘 Ecua Motors</h1>
+    <p>Bienvenido a la mejor experiencia en autos deportivos de lujo</p>
+</header>
+
+<div class="contenedor">
+
+    <h2>🔥 Marcas Destacadas</h2>
+
+    <div class="autos">
+
+        <div class="auto-card">
+            <img src="https://images.unsplash.com/photo-1617814076668-95f7c95f47d6" alt="Porsche">
+            <h3>Porsche GT3 RS</h3>
+            <p><strong>Año:</strong> 2024</p>
+            <p><strong>Precio:</strong> $220,000</p>
+        </div>
+
+        <div class="auto-card">
+            <img src="https://images.unsplash.com/photo-1605559424843-9c44f91f5f56" alt="Lamborghini">
+            <h3>Lamborghini Aventador</h3>
+            <p><strong>Año:</strong> 2023</p>
+            <p><strong>Precio:</strong> $450,000</p>
+        </div>
+
+        <div class="auto-card">
+            <img src="https://images.unsplash.com/photo-1619362288269-2c1f1d4f1a5c" alt="Ferrari">
+            <h3>Ferrari SF90</h3>
+            <p><strong>Año:</strong> 2024</p>
+            <p><strong>Precio:</strong> $520,000</p>
+        </div>
+
+        <div class="auto-card">
+            <img src="https://images.unsplash.com/photo-1617814080600-8c4c2aaca5f9" alt="BMW">
+            <h3>BMW M4 Competition</h3>
+            <p><strong>Año:</strong> 2023</p>
+            <p><strong>Precio:</strong> $95,000</p>
+        </div>
+
+        <div class="auto-card">
+            <img src="https://images.unsplash.com/photo-1603386329225-868f9b1ed1d8" alt="Mercedes">
+            <h3>Mercedes AMG GT</h3>
+            <p><strong>Año:</strong> 2024</p>
+            <p><strong>Precio:</strong> $170,000</p>
+        </div>
+
+        <div class="auto-card">
+            <img src="https://images.unsplash.com/photo-1622151834677-70f982c9efb7" alt="Pagani">
+            <h3>Pagani Huayra</h3>
+            <p><strong>Año:</strong> 2022</p>
+            <p><strong>Precio:</strong> $2,600,000</p>
+        </div>
+
+    </div>
+
+    <div class="video-section">
+        <h2>🎥 Videos de Autos Deportivos</h2>
+        <p>Porsche GT3 RS en acción 🔥</p>
+
+        <!-- Video con audio (YouTube) -->
+        <iframe 
+            src="https://www.youtube.com/embed/7E9R9Zy9LwQ"
+            title="Porsche GT3 RS"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 - Ecua Motors | Autos deportivos de alto nivel</p>
+</footer>
+
+</body>
+</html>
